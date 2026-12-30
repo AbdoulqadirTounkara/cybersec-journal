@@ -11,7 +11,7 @@ A snapshot is like a save point in a game. It saves the VM exactly how it is. I 
 ## Breaking it on purpose
 **What I ran:** `sudo rm /usr/bin/ls`
 
-**What happened:** The `ls` command stopped working. [Add the error message if you remember it, or delete this.]
+**What happened:** The `ls` command stopped working.
 
 **Why it broke:** `ls` is a small program stored in `/usr/bin`. I deleted the file, so Linux had nothing to run.
 
