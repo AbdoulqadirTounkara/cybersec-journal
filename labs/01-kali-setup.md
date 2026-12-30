@@ -1,6 +1,6 @@
 # Lab 1: Setting Up Kali Linux
 
-**Date:** December 29, 2026
+**Written:** December 29, 2026
 
 ## What did I set up?
 I set up Kali Linux in VirtualBox on my Windows PC. I used the ready-made Kali image, so I didn't have to install it from scratch. I gave it 2GB of RAM.
